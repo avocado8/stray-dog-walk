@@ -1,0 +1,44 @@
+@keyframes good-bounce {
+  0% {
+    transform: scale(1);
+    filter: drop-shadow(0 0 0px rgba(74, 222, 128, 0));
+  }
+  50% {
+    transform: scale(1.15) translateY(-5px);
+    filter: drop-shadow(0 0 20px rgba(74, 222, 128, 0.8));
+  }
+  100% {
+    transform: scale(1);
+    filter: drop-shadow(0 0 0px rgba(74, 222, 128, 0));
+  }
+}
+
+@keyframes miss-shake {
+  0% {
+    transform: translateX(0);
+    filter: drop-shadow(0 0 0px rgba(239, 68, 68, 0));
+  }
+  25% {
+    transform: translateX(-8px);
+    filter: drop-shadow(0 0 15px rgba(239, 68, 68, 0.8));
+  }
+  50% {
+    transform: translateX(8px);
+  }
+  75% {
+    transform: translateX(-8px);
+    filter: drop-shadow(0 0 15px rgba(239, 68, 68, 0.8));
+  }
+  100% {
+    transform: translateX(0);
+    filter: drop-shadow(0 0 0px rgba(239, 68, 68, 0));
+  }
+}
+
+.anim-good {
+  animation: good-bounce 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.anim-miss {
+  animation: miss-shake 0.4s ease-in-out;
+}
